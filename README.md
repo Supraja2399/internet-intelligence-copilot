@@ -1,20 +1,4 @@
-# Internet Intelligence Copilot — Meridian SOC (Censys proof build)
-
-A SIMULATION of the kind of SOC/TH-team AI work in the Censys Senior AI/LLM
-Engineer posting: an agent that triages internet-exposure findings and drafts
-grounded investigation summaries for a fictional security team — with RAG
-pipelines, RAGAS-style evals and automated regression testing, prompt
-engineering, guardrails, Python backend/APIs, and CI/CD-style deploy gating.
-
-**Fictional company.** Meridian SOC is invented. The KB (40 synthetic docs),
-the 8 investigation tickets, the 8 exposure findings, and the 6 asset records
-are all made up. Hosts use `.example` domains, IPs are TEST-NET ranges
-reserved for documentation (192.0.2.x / 198.51.100.x / 203.0.113.x), and
-vulnerability IDs are invented (MVD-2026-####) — nothing here is real Censys
-data, a real host, a real CVE, or a real company. Nothing here claims a
-Censys deployment or production internet-intelligence experience. The model
-adapter is a deterministic local stand-in: it composes answers only from
-retrieved sentences and never calls any provider.
+# Internet Intelligence Copilot — Meridian SOC (Simulation)
 
 ## What it does
 
@@ -50,6 +34,24 @@ retrieved sentences and never calls any provider.
   and a CI-style deploy gate that passes only if every case passes, no
   automatic action was recorded, and the synthetic data is byte-identical
   before and after.
+
+## Background
+
+A SIMULATION of the kind of SOC/TH-team AI work in the Censys Senior AI/LLM
+Engineer posting: an agent that triages internet-exposure findings and drafts
+grounded investigation summaries for a fictional security team — with RAG
+pipelines, RAGAS-style evals and automated regression testing, prompt
+engineering, guardrails, Python backend/APIs, and CI/CD-style deploy gating.
+
+**Fictional company.** Meridian SOC is invented. The KB (40 synthetic docs),
+the 8 investigation tickets, the 8 exposure findings, and the 6 asset records
+are all made up. Hosts use `.example` domains, IPs are TEST-NET ranges
+reserved for documentation (192.0.2.x / 198.51.100.x / 203.0.113.x), and
+vulnerability IDs are invented (MVD-2026-####) — nothing here is real Censys
+data, a real host, a real CVE, or a real company. Nothing here claims a
+Censys deployment or production internet-intelligence experience. The model
+adapter is a deterministic local stand-in: it composes answers only from
+retrieved sentences and never calls any provider.
 
 ## The eval harness is RAGAS-style, not RAGAS or LangSmith
 
