@@ -1,0 +1,82 @@
+[
+  {
+    "id": "F-101",
+    "title": "Exposed administrative console",
+    "host": "webadmin-01.meridian-internal.example",
+    "ip": "192.0.2.14",
+    "severity": "High",
+    "vuln_id": "MVD-2026-0098",
+    "status": "Open",
+    "summary": "Internet-reachable administrative console without network allowlisting."
+  },
+  {
+    "id": "F-102",
+    "title": "Open database port",
+    "host": "db-replica-03.meridian-internal.example",
+    "ip": "198.51.100.27",
+    "severity": "Critical",
+    "vuln_id": "MVD-2026-0102",
+    "status": "Open",
+    "summary": "Database listener answers unauthenticated connection probes from the internet."
+  },
+  {
+    "id": "F-103",
+    "title": "Unpatched VPN gateway",
+    "host": "vpn-edge-01.meridian-internal.example",
+    "ip": "192.0.2.58",
+    "severity": "Critical",
+    "vuln_id": "MVD-2026-0117",
+    "status": "Open",
+    "summary": "VPN gateway runs a software version with a known remote code execution vulnerability."
+  },
+  {
+    "id": "F-104",
+    "title": "Expired TLS certificate",
+    "host": "portal-02.meridian-internal.example",
+    "ip": "203.0.113.41",
+    "severity": "Medium",
+    "vuln_id": "MVD-2026-0121",
+    "status": "Open",
+    "summary": "Public web service serves an expired TLS certificate."
+  },
+  {
+    "id": "F-105",
+    "title": "Public cloud storage bucket",
+    "host": "meridian-soc-reports-example",
+    "ip": "198.51.100.60",
+    "severity": "High",
+    "vuln_id": "MVD-2026-0133",
+    "status": "Open",
+    "summary": "Storage bucket containing internal reports is readable by anyone on the internet."
+  },
+  {
+    "id": "F-106",
+    "title": "Default credentials on network device",
+    "host": "switch-lab-02.meridian-internal.example",
+    "ip": "198.51.100.83",
+    "severity": "High",
+    "vuln_id": "MVD-2026-0129",
+    "status": "Open",
+    "summary": "Network switch accepts the vendor default username and password."
+  },
+  {
+    "id": "F-107",
+    "title": "Dangling DNS record",
+    "host": "archive.meridian-internal.example",
+    "ip": "203.0.113.77",
+    "severity": "High",
+    "vuln_id": "MVD-2026-0138",
+    "status": "Open",
+    "summary": "DNS record points at a decommissioned cloud host that no longer belongs to Meridian SOC."
+  },
+  {
+    "id": "F-108",
+    "title": "Exposed source code repository",
+    "host": "git-02.meridian-internal.example",
+    "ip": "192.0.2.77",
+    "severity": "High",
+    "vuln_id": "MVD-2026-0144",
+    "status": "Open",
+    "summary": "Source code repository reachable without authentication, containing deployment scripts."
+  }
+]

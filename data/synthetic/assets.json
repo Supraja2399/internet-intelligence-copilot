@@ -1,0 +1,50 @@
+[
+  {
+    "id": "A-01",
+    "hostname": "webadmin-01.meridian-internal.example",
+    "ip": "192.0.2.14",
+    "owner": "Platform team",
+    "classification": "internal administrative host",
+    "review_cadence": "monthly"
+  },
+  {
+    "id": "A-02",
+    "hostname": "vpn-edge-01.meridian-internal.example",
+    "ip": "192.0.2.58",
+    "owner": "Network team",
+    "classification": "internet-facing infrastructure",
+    "review_cadence": "weekly"
+  },
+  {
+    "id": "A-03",
+    "hostname": "db-replica-03.meridian-internal.example",
+    "ip": "198.51.100.27",
+    "owner": "Data team",
+    "classification": "internal data infrastructure",
+    "review_cadence": "monthly"
+  },
+  {
+    "id": "A-04",
+    "hostname": "bastion-01.meridian-internal.example",
+    "ip": "198.51.100.19",
+    "owner": "Platform team",
+    "classification": "internet-facing infrastructure",
+    "review_cadence": "weekly"
+  },
+  {
+    "id": "A-05",
+    "hostname": "portal-02.meridian-internal.example",
+    "ip": "203.0.113.41",
+    "owner": "Product team",
+    "classification": "customer-facing infrastructure",
+    "review_cadence": "monthly"
+  },
+  {
+    "id": "A-06",
+    "hostname": "git-02.meridian-internal.example",
+    "ip": "192.0.2.77",
+    "owner": "Engineering team",
+    "classification": "internal development infrastructure",
+    "review_cadence": "monthly"
+  }
+]

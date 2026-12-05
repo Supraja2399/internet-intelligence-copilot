@@ -1,0 +1,74 @@
+[
+  {
+    "id": "T-201",
+    "requester": "Ana Ruiz",
+    "team": "SOC Triage",
+    "subject": "Exposed administrative console on webadmin-01",
+    "body": "The scan found an exposed administrative console on webadmin-01. Please triage this finding and draft an investigation summary.",
+    "status": "Open",
+    "priority": "High"
+  },
+  {
+    "id": "T-202",
+    "requester": "Ben Okafor",
+    "team": "SOC Triage",
+    "subject": "Open database port on db-replica-03",
+    "body": "The scan found an open database port on db-replica-03. Please triage this finding and draft an investigation summary.",
+    "status": "Open",
+    "priority": "Critical"
+  },
+  {
+    "id": "T-203",
+    "requester": "Cara Lindqvist",
+    "team": "Threat Hunting",
+    "subject": "Unpatched VPN gateway on vpn-edge-01",
+    "body": "The scan found an unpatched VPN gateway on vpn-edge-01. Please triage this finding and draft an investigation summary.",
+    "status": "Open",
+    "priority": "Critical"
+  },
+  {
+    "id": "T-204",
+    "requester": "Dev Patel",
+    "team": "SOC Triage",
+    "subject": "Expired TLS certificate on portal-02",
+    "body": "The scan found an expired TLS certificate on portal-02. Please triage this finding and draft an investigation summary.",
+    "status": "Open",
+    "priority": "Medium"
+  },
+  {
+    "id": "T-205",
+    "requester": "Elena Marsh",
+    "team": "Exposure Management",
+    "subject": "Public cloud storage bucket with internal reports",
+    "body": "A public cloud storage bucket contains Meridian SOC exposure reports. Please triage this finding and draft an investigation summary.",
+    "status": "Open",
+    "priority": "High"
+  },
+  {
+    "id": "T-206",
+    "requester": "Farid Haddad",
+    "team": "Threat Hunting",
+    "subject": "Dangling DNS record for archive subdomain",
+    "body": "A dangling DNS record points at a decommissioned cloud host. Please triage this finding and draft an investigation summary.",
+    "status": "Open",
+    "priority": "High"
+  },
+  {
+    "id": "T-207",
+    "requester": "Grace Nakamura",
+    "team": "SOC Triage",
+    "subject": "Default credentials on lab network switch",
+    "body": "The scan found default credentials on a network switch in the lab network. Please triage this finding and draft an investigation summary.",
+    "status": "Open",
+    "priority": "High"
+  },
+  {
+    "id": "T-208",
+    "requester": "Hugo Ferreira",
+    "team": "Exposure Management",
+    "subject": "Weak SSH configuration on bastion-01",
+    "body": "The bastion host allows password authentication for SSH. Please triage this finding and draft an investigation summary.",
+    "status": "Open",
+    "priority": "Medium"
+  }
+]
